@@ -51,7 +51,7 @@ The extension should follow Pi’s philosophy:
 ## 4. Recommended package layout
 
 ```text
-pi-searchxng/
+pi-searxng/
   package.json
   tsconfig.json
   README.md
@@ -85,7 +85,7 @@ For distribution through Pi packages later:
 
 ```json
 {
-  "name": "pi-searchxng",
+  "name": "pi-searxng",
   "version": "0.1.0",
   "type": "module",
   "dependencies": {
@@ -1013,7 +1013,7 @@ Avoid live public SearXNG instances in tests.
 ### Local development
 
 ```bash
-cd pi-searchxng
+cd pi-searxng
 npm install
 npm test
 npm run typecheck
